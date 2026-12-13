@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter - convert your currency </title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital@0;1&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            font-family: 'Noto Sans', sans-serif;
+            font-weight: 900 ;
+            display: flex;
+            font-size: 20px;
+            background-color: rgb(214, 191, 235);
+            padding: 23px;
+        }
+        
+
+        nav li a{
+            text-decoration: none;
+            color: black;
+            transition: all;
+            transition-duration:  500ms;
+
+        }
+
+         nav li a:hover{
+            text-decoration: none;
+            color: rgba(16, 84, 151, 0.959);
+
+        }
+
+
+
+
+        div.logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 23px;
+        }
+
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul{
+            display: flex;
+        }
+
+       .Container{
+          min-height: 100vh;
+          font-family: 'Poppins', sans-serif;
+       }
+       footer{
+        text-align: center;
+        font-family: 'Poppins', sans-serif;
+       }
+    </style>
+</head>
+<body>
+    <nav>
+       <div class="logo">My Currency Converter</div> 
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/About us">About us</a></li>
+        <li><a href="/Contact">Contact</a></li>
+      </ul>
+
+
+    </nav>
+    
+    <div class="Container ">
+        <form action="/action.php" method="get">
+            <select name="country">
+                <option value="INR">Indian Rupee</option>
+                <option value="USD">US Dollar</option>
+                <option value="EUR">Euro</option>
+            </select>
+            <label><input name="terms" type="checkbox" value="tandc" /> Accept terms</label><br />
+            <input type="submit" value="Submit" />
+        </form>
+
+
+    </div>
+    <footer>
+        Copyright &copy; All rights reserved
+    </footer>
+    <script src="main.js">
+
+
+    </script>
+</body>
+</html>
